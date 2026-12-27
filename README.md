@@ -1,17 +1,16 @@
-# uptodo
+# UpTodo
 
-A new Flutter project.
+UI for a to-do app built with Flutter (onboarding and authentication screens).
 
-## Getting Started
+## Features
+- Intro, onboarding (PageView) and start screens
+- Login and register forms with password confirmation
+- Named-route navigation
 
-This project is a starting point for a Flutter application.
+Authentication is UI only, with no backend yet.
 
-A few resources to get you started if this is your first Flutter project:
+## Run
+    flutter pub get
+    flutter run
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Screenshots
