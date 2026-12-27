@@ -20,6 +20,7 @@ class MyApp extends StatelessWidget {
       home:IntroScreen()
         ,
         routes:{
+    "home":(context)=>const Scaffold(body: Center(child: Text("Home - coming soon"))),
     "onboarding":(context)=>Onboarding(),
     "intro":(context)=>IntroScreen(),
     "startscreen" :(context)=>Startscreen(),
