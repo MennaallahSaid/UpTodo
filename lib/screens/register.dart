@@ -106,8 +106,9 @@ class _RegisterScreenState extends State<RegisterScreen> {
                                   isPressed = true;
                                 });
                                 formstate.currentState!.save();
-                                formstate.currentState!.validate();
-                                Navigator.of(context).pushNamedAndRemoveUntil("home", (route) => false);
+                                if (formstate.currentState!.validate()) {
+                                  Navigator.of(context).pushNamedAndRemoveUntil("home", (route) => false);
+                                }
                               },
                               child:isPressed?Text("Login",style:TextStyle(
                                   color:Colors.white,
